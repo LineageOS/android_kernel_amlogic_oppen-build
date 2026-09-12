@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4dfb0e4d_e4f5ddac",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-09-12T15:20:09Z",
+      "side": 1,
+      "message": "Goes with: https://review.lineageos.org/c/LineageOS/android_kernel_amlogic_common_drivers/+/501846",
+      "revId": "66edb4593c00f1c49de779ff79786e4d3ccd463e",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
